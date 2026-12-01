@@ -2,27 +2,44 @@
 
 <img src="assets/profile-banner.svg" width="100%" alt="Girma Ashetu Asefa — Useful software. Thoughtfully built. Full-stack development.">
 
-<p>Software engineering student · Full-stack web development<br>Jimma Institute of Technology · Ethiopia</p>
+<p><strong>Software engineering student · Full-stack web development</strong><br>Jimma Institute of Technology · Based in Ambo, Ethiopia</p>
+
+<p>Thoughtful interfaces. Connected APIs. Practical software.</p>
 
 <a href="https://my-portfolio1-theta-one.vercel.app/"><img alt="Explore my portfolio" src="https://img.shields.io/badge/PORTFOLIO-Explore_my_work-d1f996?style=for-the-badge&labelColor=142019&color=d1f996"></a>
 <a href="https://www.linkedin.com/in/girma-ashetu-a146b9422"><img alt="Connect on LinkedIn" src="https://img.shields.io/badge/LINKEDIN-Let's_connect-0A66C2?style=for-the-badge&labelColor=142019"></a>
 <a href="mailto:girme405@gmail.com"><img alt="Email Girma" src="https://img.shields.io/badge/EMAIL-Say_hello-d1f996?style=for-the-badge&labelColor=142019&color=d1f996"></a>
 
-**[Selected work](#selected-work) · [Toolkit](#toolkit) · [Learning](#learning) · [Connect](#connect)**
+**[Featured projects](#featured-projects) · [Working stack](#working-stack) · [Learning](#learning) · [Connect](#connect)**
 
 </div>
 
 ---
 
-### From an everyday problem to a working application.
+### From a real workflow to a working application.
 
-I build responsive interfaces, backend APIs, and database-backed applications. I’m developing my craft through real projects—with attention to clear workflows, accessibility, and readable code.
+Hi, I’m **Girma Ashetu Asefa**. I build web applications that connect responsive interfaces, backend APIs, and databases. I’m developing my craft through practical projects, with attention to clear workflows, accessible interfaces, and readable code.
 
-**My focus:** connecting the interface, application logic, and data into one useful experience.
+Currently building **Photo House Management System**, a staff workspace for photography studios. My projects also explore academic management, content editing, and everyday business workflows.
 
-## Selected work
+## Featured projects
 
-### 01 / SOS Student Record System
+### 01 / Photo House Management System
+**From customer orders to production and handover.**
+
+<a href="https://phms-delta.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/phms-dashboard.png" width="900" alt="Photo House Management System dashboard with grouped navigation, branch metrics, and role permissions"></a>
+
+A photography-studio management application connecting customer orders, payments, production files, equipment, and branch operations through staff workspaces.
+
+- **Workflow:** Order creation, payment tracking, editing and file handovers, and delivery.
+- **Architecture:** Angular frontend, NestJS API, TypeORM, and PostgreSQL with permission-based access.
+- **Stack:** Angular · TypeScript · NestJS · PostgreSQL · Tailwind CSS
+
+**[Open live application ↗](https://phms-delta.vercel.app/)** · [Explore my project case studies](https://my-portfolio1-theta-one.vercel.app/projects)
+
+---
+
+### 02 / SOS Student Record System
 **Student registration. Academic records. Connected school workflows.**
 
 <a href="https://srs-staging.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/srs-login-medium.jpg" width="800" alt="SOS Student Record System staging homepage preview"></a>
@@ -36,7 +53,7 @@ A school management application covering registration, role-specific dashboards,
 
 ---
 
-### 02 / Developer Portfolio & Content Studio
+### 03 / Developer Portfolio & Content Studio
 **A portfolio that grows with the work.**
 
 <a href="https://my-portfolio1-theta-one.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/portfolio-home-real-medium.jpg" width="800" alt="Developer Portfolio homepage preview"></a>
@@ -49,39 +66,45 @@ A responsive project catalogue with searchable work, demo links, authenticated c
 **[Visit portfolio ↗](https://my-portfolio1-theta-one.vercel.app/)** · [View source code](https://github.com/Girma-Ashetu/my-portfolio)
 
 <details>
-<summary><strong>More work / Taste of Ethiopia</strong></summary>
+<summary><strong>Also built / Taste of Ethiopia</strong></summary>
 
-An Ethiopian cuisine web project built with PHP and MySQL, with separate frontend and backend code.
+An Ethiopian cuisine web project with dish listings, a cart interface, blog pages, and a contact form, built with PHP and MySQL.
 
 [Explore the repository](https://github.com/Girma-Ashetu/Taste-of-Ethiopia.github.io)
 
 </details>
 
-## Toolkit
+## Working stack
 
 **Interface & experience**
 
-<img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap&theme=dark" alt="React, JavaScript, HTML, CSS, Bootstrap" height="42">
+<img src="https://skillicons.dev/icons?i=react,angular,ts,js,tailwind,bootstrap&theme=dark" alt="React, Angular, TypeScript, JavaScript, Tailwind CSS, Bootstrap" height="42">
+
+Responsive layouts, reusable components, clear form feedback, and keyboard-friendly navigation.
 
 **Backend & application logic**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,java,py,php&theme=dark" alt="Node.js, Express, Java, Python, PHP" height="42">
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php&theme=dark" alt="Node.js, NestJS, Express, PHP" height="42">
 
-**Databases I’ve learned**
+APIs, authentication, permissions, validation, and connected application workflows.
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="MySQL, PostgreSQL, MongoDB" height="42">
+**Data & development tools**
 
-**Mobile & development tools**
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,vercel&theme=dark" alt="PostgreSQL, MySQL, Git, GitHub, Vercel" height="42">
 
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,git,github&theme=dark" alt="Flutter, Dart, Android Studio, Git, GitHub" height="42">
+Relational data modeling, version control, and deploying applications that work together.
 
 ## Learning
 
-**New frameworks. Broader possibilities.**
+I’m strengthening my work with **Angular, NestJS, TypeScript, and PostgreSQL**, while exploring **Django, Python, Java, MongoDB, and mobile development**.
 
-<img src="https://skillicons.dev/icons?i=nestjs,django,angular,ts&theme=dark" alt="Currently learning NestJS, Django, Angular, TypeScript" height="42">
+<details>
+<summary><strong>More technologies I’m exploring</strong></summary>
 
-Currently exploring **NestJS, Django, Angular, and TypeScript**, while continuing to practice with **MySQL, PostgreSQL, and MongoDB**.
+<br>
+<img src="https://skillicons.dev/icons?i=django,py,java,mongodb,flutter,dart,androidstudio&theme=dark" alt="Django, Python, Java, MongoDB, Flutter, Dart, Android Studio" height="42">
+
+</details>
 
 <details>
 <summary><strong>What guides my learning</strong></summary>
@@ -98,9 +121,9 @@ Currently exploring **NestJS, Django, Angular, and TypeScript**, while continuin
 
 ## Connect
 
-**A good conversation. A great place to start.**
+**Let’s build something useful.**
 
-I’m interested in opportunities to learn, collaborate, and contribute to useful software.
+I’m interested in collaboration and opportunities to learn by building practical software.
 
 [LinkedIn](https://www.linkedin.com/in/girma-ashetu-a146b9422) · [Portfolio](https://my-portfolio1-theta-one.vercel.app/) · [Email](mailto:girme405@gmail.com)
 
