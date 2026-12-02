@@ -20,7 +20,7 @@
 
 Hi, I’m **Girma Ashetu Asefa**. I build web applications that connect responsive interfaces, backend APIs, and databases. I’m developing my craft through practical projects, with attention to clear workflows, accessible interfaces, and readable code.
 
-Currently building **Photo House Management System**, a staff workspace for photography studios. My projects also explore academic management, content editing, and everyday business workflows.
+My recent work includes **Photo House Management System**, a photography-studio staff workspace, and **JIT Class Schedule Management System**, a campus timetable application. I focus on connecting useful interfaces with reliable application workflows.
 
 ## Featured projects
 
@@ -35,7 +35,7 @@ A photography-studio management application connecting customer orders, payments
 - **Architecture:** Angular frontend, NestJS API, TypeORM, and PostgreSQL with permission-based access.
 - **Stack:** Angular · TypeScript · NestJS · PostgreSQL · Tailwind CSS
 
-**[Open live application ↗](https://phms-delta.vercel.app/)** · [Explore my project case studies](https://my-portfolio1-theta-one.vercel.app/projects)
+**[Open live application ↗](https://phms-delta.vercel.app/)** · [Read the case study](https://my-portfolio1-theta-one.vercel.app/projects/photo-house-management-system)
 
 ---
 
@@ -49,11 +49,28 @@ A school management application covering registration, role-specific dashboards,
 - **My contribution:** Full-stack implementation for an academic team project. I implemented the frontend, Express backend, and MySQL data layer.
 - **Stack:** JavaScript · Bootstrap · Node.js · Express · MySQL · Socket.IO
 
-**[Open staging demo ↗](https://srs-staging.vercel.app/)** · [Explore the case study](https://my-portfolio1-theta-one.vercel.app/projects)
+**[Open staging demo ↗](https://srs-staging.vercel.app/)** · [Read the case study](https://my-portfolio1-theta-one.vercel.app/projects/sos-student-record-system)
 
 ---
 
-### 03 / Developer Portfolio & Content Studio
+### 03 / JIT Class Schedule Management System
+**Campus timetables. Coordinated rooms. Clear published schedules.**
+
+<a href="https://my-portfolio1-theta-one.vercel.app/projects/jit-class-schedule-management-system"><img src="https://my-portfolio1-theta-one.vercel.app/api/screenshots/0158a025-efe9-4f4c-b800-0460dd0b587b" width="900" alt="JIT Schedule homepage with campus background and class schedule preview"></a>
+
+A timetable application for Jimma Institute of Technology, organizing courses, instructors, rooms, academic years, and student sections.
+
+- **Workflow:** Academic setup, course-offering approval, timetable editing and publication, and filtered schedule search.
+- **Validation:** Checks competing room, instructor, and section assignments before saving a schedule.
+- **Stack:** React · Vite · JavaScript · Node.js · Express · MySQL
+
+**[View source code](https://github.com/Girma-Ashetu/JCSMS)** · [Read the case study](https://my-portfolio1-theta-one.vercel.app/projects/jit-class-schedule-management-system) · [Temporary demo ↗](https://results-parties-ratios-pro.trycloudflare.com/)
+
+<sub>The temporary demo is available while its Cloudflare tunnel and local server are running.</sub>
+
+---
+
+### 04 / Developer Portfolio & Content Studio
 **A portfolio that grows with the work.**
 
 <a href="https://my-portfolio1-theta-one.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/portfolio-home-real-medium.jpg" width="800" alt="Developer Portfolio homepage preview"></a>
