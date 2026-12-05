@@ -3,13 +3,13 @@
 <img src="assets/profile-banner.svg" width="1200" alt="Girma Ashetu Asefa. Thoughtful interfaces. Practical software. Full-stack web developer and software engineering student.">
 
 <p>
-  <a href="https://my-portfolio1-theta-one.vercel.app/"><strong>Explore my work ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/girma-ashetu-a146b9422"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
-  <a href="https://www.upwork.com/freelancers/~013f2ff67dd4c17d53"><strong>Work with me</strong></a> &nbsp; / &nbsp;
-  <a href="mailto:seniashetu@gmail.com"><strong>Email</strong></a>
+  <a href="https://my-portfolio1-theta-one.vercel.app/"><img src="assets/link-portfolio.svg" width="174" alt="Explore my work"></a>
+  <a href="https://www.linkedin.com/in/girma-ashetu-a146b9422"><img src="assets/link-linkedin.svg" width="174" alt="Connect on LinkedIn"></a>
+  <a href="https://www.upwork.com/freelancers/~013f2ff67dd4c17d53"><img src="assets/link-upwork.svg" width="174" alt="Work with me on Upwork"></a>
+  <a href="mailto:seniashetu@gmail.com"><img src="assets/link-email.svg" width="174" alt="Get in touch by email"></a>
 </p>
 
-### Interfaces that make sense. Systems that connect.
+### From a clear interface to a connected application.
 
 I build web applications for student records, campus scheduling, and business operations.<br>
 My work connects responsive interfaces, backend APIs, and relational data.
@@ -18,17 +18,21 @@ My work connects responsive interfaces, backend APIs, and relational data.
 
 ---
 
-### A little about me
+<a href="https://my-portfolio1-theta-one.vercel.app/Girma-Ashetu-1st-Place-Cursor-Hackathon-Jimma.pdf"><img src="assets/recognition.svg" width="1200" alt="1st place, Cursor Hackathon Jimma, November 21–22, 2026, Jimma University. View certificate."></a>
+
+### The developer behind the work
 
 - **Studying:** B.Sc. in Software Engineering at Jimma Institute of Technology; expected graduation **July 2028**.
 - **Building with:** React, Angular, TypeScript, Node.js, Express, NestJS, MySQL, and PostgreSQL.
 - **Deepening my skills:** backend structure, frontend application design, Django, and MongoDB fundamentals.
-- **Recognition:** **1st place, Cursor Hackathon Jimma**, November 21–22, 2026, Jimma University. [View the certificate](https://my-portfolio1-theta-one.vercel.app/Girma-Ashetu-1st-Place-Cursor-Hackathon-Jimma.pdf).
+- **Recognition:** 1st place, Cursor Hackathon Jimma — November 2026, Jimma University.
 - **Open to:** focused freelance work and collaboration on practical web applications.
 
 ### Selected work
 
-#### 01 / SOS Student Record System
+<sub>01 / EDUCATION & STUDENT RECORDS</sub>
+
+#### SOS Student Record System
 
 <a href="https://srs-staging.vercel.app/"><img src="assets/srs-preview.jpg" width="900" alt="SOS Student Record System staging homepage"></a>
 
@@ -38,7 +42,13 @@ An academic team project for which I implemented the **frontend, Express API, an
 
 [**Try the staging demo ↗**](https://srs-staging.vercel.app/) &nbsp; / &nbsp; [Implementation story](https://my-portfolio1-theta-one.vercel.app/projects/sos-student-record-system)
 
-#### 02 / Photo House Management System
+---
+
+<sub>02 / BUSINESS OPERATIONS</sub>
+
+#### Photo House Management System
+
+<a href="https://phms-delta.vercel.app/"><img src="assets/phms-preview.jpg" width="900" alt="PHMS administration dashboard with branch metrics, user roles, and permissions"></a>
 
 A staff workspace connecting **customer orders, payment records, production files, equipment, and branch operations**. Order progress, production progress, and payment status are modeled separately.
 
@@ -46,7 +56,13 @@ A staff workspace connecting **customer orders, payment records, production file
 
 [**Open the demo ↗**](https://phms-delta.vercel.app/) &nbsp; / &nbsp; [Implementation story](https://my-portfolio1-theta-one.vercel.app/projects/photo-house-management-system) &nbsp; / &nbsp; <sub>Source repository is private.</sub>
 
-#### 03 / JIT Class Schedule Management System
+---
+
+<sub>03 / CAMPUS SCHEDULING</sub>
+
+#### JIT Class Schedule Management System
+
+<a href="https://jcsms.vercel.app/"><img src="assets/jcsms-preview.jpg" width="900" alt="JIT Schedule homepage with campus imagery and timetable preview"></a>
 
 A campus timetable application with **course offerings, room and instructor conflict checks, and published schedule search**. Draft and published schedules have distinct workflows.
 
@@ -54,18 +70,11 @@ A campus timetable application with **course offerings, room and instructor conf
 
 [**Open the demo ↗**](https://jcsms.vercel.app/) &nbsp; / &nbsp; [Source code](https://github.com/Girma-Ashetu/JCSMS) &nbsp; / &nbsp; [Implementation story](https://my-portfolio1-theta-one.vercel.app/projects/jit-class-schedule-management-system)
 
-<details>
-<summary><strong>See the PHMS and JCSMS interfaces</strong></summary>
+---
 
-<p><strong>Photo House Management System</strong></p>
-<a href="https://phms-delta.vercel.app/"><img src="assets/phms-preview.jpg" width="900" alt="PHMS administration dashboard with branch metrics, user roles, and permissions"></a>
+<sub>04 / PERSONAL PLATFORM</sub>
 
-<p><strong>JIT Class Schedule Management System</strong></p>
-<a href="https://jcsms.vercel.app/"><img src="assets/jcsms-preview.jpg" width="900" alt="JIT Schedule homepage with campus imagery and timetable preview"></a>
-
-</details>
-
-#### 04 / Developer Portfolio & Content Studio
+#### Developer Portfolio & Content Studio
 
 The place where I document my work: **searchable projects, case studies, certificate management, and authenticated content editing**, with a database-backed contact workflow.
 
@@ -73,7 +82,9 @@ The place where I document my work: **searchable projects, case studies, certifi
 
 [**Visit the portfolio ↗**](https://my-portfolio1-theta-one.vercel.app/) &nbsp; / &nbsp; [Source code](https://github.com/Girma-Ashetu/my-portfolio)
 
-### My toolkit
+---
+
+### Tools I build with
 
 **Frontend**<br>
 React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap
@@ -96,15 +107,15 @@ Git, GitHub, Vercel, responsive layouts, keyboard-accessible interactions
 
 ### How I approach a build
 
-**Understand the workflow → connect the interface and data → test and refine.**
+**Understand → Design → Build → Test → Refine**
 
-I document what I built, the decisions behind it, and what still needs verification. My project stories focus on implementation rather than unsupported adoption or performance claims.
+I start with the workflow people need, connect the interface to the API and data, and refine the details through testing. Explore the project stories for the implementation decisions behind each application.
 
 ---
 
 <div align="center">
 
-### Have a useful problem to solve?
+<a href="https://www.upwork.com/freelancers/~013f2ff67dd4c17d53"><img src="assets/contact-banner.svg" width="1200" alt="Have a project in mind? Let's build something useful together. Start a conversation on Upwork."></a>
 
 [**Start a conversation on Upwork**](https://www.upwork.com/freelancers/~013f2ff67dd4c17d53) &nbsp; / &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/girma-ashetu-a146b9422) &nbsp; / &nbsp; [Email me](mailto:seniashetu@gmail.com)
 
