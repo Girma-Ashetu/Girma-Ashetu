@@ -30,7 +30,22 @@ My work connects responsive interfaces, backend APIs, and relational data.
 
 ### Selected work
 
-<sub>01 / EDUCATION & STUDENT RECORDS</sub>
+<sub>01 / PERSONAL PLATFORM</sub>
+
+#### Developer Portfolio & Content Studio
+
+<a href="https://my-portfolio1-theta-one.vercel.app/"><img src="assets/portfolio-preview.jpg" width="900" alt="Girma Ashetu's developer portfolio homepage with an interactive terminal, project navigation, and contact links. Click to visit the live portfolio."></a>
+
+The place where I document my work: **searchable projects, case studies, certificate management, and authenticated content editing**, with a database-backed contact workflow.
+
+<sub>React · Vite · Node.js · Express · MySQL</sub>
+
+[**Visit the portfolio ↗**](https://my-portfolio1-theta-one.vercel.app/) &nbsp; / &nbsp; [Source code](https://github.com/Girma-Ashetu/my-portfolio)
+
+
+---
+
+<sub>02 / EDUCATION & STUDENT RECORDS</sub>
 
 #### SOS Student Record System
 
@@ -44,7 +59,7 @@ An academic team project for which I implemented the **frontend, Express API, an
 
 ---
 
-<sub>02 / BUSINESS OPERATIONS</sub>
+<sub>03 / BUSINESS OPERATIONS</sub>
 
 #### Photo House Management System
 
@@ -58,7 +73,7 @@ A staff workspace connecting **customer orders, payment records, production file
 
 ---
 
-<sub>03 / CAMPUS SCHEDULING</sub>
+<sub>04 / CAMPUS SCHEDULING</sub>
 
 #### JIT Class Schedule Management System
 
@@ -69,18 +84,6 @@ A campus timetable application with **course offerings, room and instructor conf
 <sub>React · Vite · Node.js · Express · MySQL</sub>
 
 [**Open the demo ↗**](https://jcsms.vercel.app/) &nbsp; / &nbsp; [Source code](https://github.com/Girma-Ashetu/JCSMS) &nbsp; / &nbsp; [Implementation story](https://my-portfolio1-theta-one.vercel.app/projects/jit-class-schedule-management-system)
-
----
-
-<sub>04 / PERSONAL PLATFORM</sub>
-
-#### Developer Portfolio & Content Studio
-
-The place where I document my work: **searchable projects, case studies, certificate management, and authenticated content editing**, with a database-backed contact workflow.
-
-<sub>React · Vite · Node.js · Express · MySQL</sub>
-
-[**Visit the portfolio ↗**](https://my-portfolio1-theta-one.vercel.app/) &nbsp; / &nbsp; [Source code](https://github.com/Girma-Ashetu/my-portfolio)
 
 ---
 
