@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="1200" alt="Girma Ashetu Asefa. Thoughtful interfaces. Practical software. Full-stack web developer and software engineering student.">
+<img src="assets/developer-banner.svg" width="1200" alt="Girma Ashetu Asefa. I build ideas into useful software. Full-stack web developer and software engineering student.">
 
 <p>
   <a href="https://my-portfolio1-theta-one.vercel.app/"><img src="assets/link-portfolio.svg" width="174" alt="Explore my work"></a>
