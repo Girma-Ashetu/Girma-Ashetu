@@ -1,77 +1,113 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" width="100%" alt="Girma Ashetu Asefa · Software engineering student and full-stack developer">
-
-<p>Jimma Institute of Technology · Ambo, Ethiopia</p>
+<img src="assets/profile-banner.svg" width="1200" alt="Girma Ashetu Asefa. Thoughtful interfaces. Practical software. Full-stack web developer and software engineering student.">
 
 <p>
-  <a href="https://my-portfolio1-theta-one.vercel.app/"><strong>Portfolio</strong></a> ·
-  <a href="https://www.linkedin.com/in/girma-ashetu-a146b9422"><strong>LinkedIn</strong></a> ·
-  <a href="mailto:girme405@gmail.com"><strong>Email</strong></a>
+  <a href="https://my-portfolio1-theta-one.vercel.app/"><strong>Explore my work ↗</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/girma-ashetu-a146b9422"><strong>LinkedIn</strong></a> &nbsp; / &nbsp;
+  <a href="https://www.upwork.com/freelancers/~013f2ff67dd4c17d53"><strong>Work with me</strong></a> &nbsp; / &nbsp;
+  <a href="mailto:seniashetu@gmail.com"><strong>Email</strong></a>
 </p>
+
+### Interfaces that make sense. Systems that connect.
+
+I build web applications for student records, campus scheduling, and business operations.<br>
+My work connects responsive interfaces, backend APIs, and relational data.
 
 </div>
 
-I build full-stack web applications for scheduling, student records, and studio operations. I enjoy working across the interface, API, and database to make everyday tasks easier to complete.
+---
 
-## Featured projects
+### A little about me
 
-### JIT Class Schedule Management System
+- **Studying:** B.Sc. in Software Engineering at Jimma Institute of Technology; expected graduation **July 2028**.
+- **Building with:** React, Angular, TypeScript, Node.js, Express, NestJS, MySQL, and PostgreSQL.
+- **Deepening my skills:** backend structure, frontend application design, Django, and MongoDB fundamentals.
+- **Recognition:** **1st place, Cursor Hackathon Jimma**, November 21–22, 2026, Jimma University. [View the certificate](https://my-portfolio1-theta-one.vercel.app/Girma-Ashetu-1st-Place-Cursor-Hackathon-Jimma.pdf).
+- **Open to:** focused freelance work and collaboration on practical web applications.
 
-<a href="https://jcsms.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/api/screenshots/0158a025-efe9-4f4c-b800-0460dd0b587b" width="900" alt="JIT Schedule homepage with the campus backdrop and timetable preview"></a>
+### Selected work
 
-A timetable application for Jimma Institute of Technology. Staff can review course offerings and publish schedules after checking for room, instructor, and section conflicts.
+#### 01 / SOS Student Record System
 
-**React · Vite · Express · MySQL**
+<a href="https://srs-staging.vercel.app/"><img src="assets/srs-preview.jpg" width="900" alt="SOS Student Record System staging homepage"></a>
 
-[**Open the frontend**](https://jcsms.vercel.app/) · [Source code](https://github.com/Girma-Ashetu/JCSMS) · [Case study](https://my-portfolio1-theta-one.vercel.app/projects/jit-class-schedule-management-system)
+An academic team project for which I implemented the **frontend, Express API, and MySQL data layer**. Registration, attendance, grades, reports, and messaging are organized into role-specific workflows.
 
-### Photo House Management System
+<sub>JavaScript · Bootstrap · Node.js · Express · MySQL · Socket.IO</sub>
 
-A photography studio workspace for tracking customer orders, payments, editing, file handovers, and delivery across branches.
+[**Try the staging demo ↗**](https://srs-staging.vercel.app/) &nbsp; / &nbsp; [Implementation story](https://my-portfolio1-theta-one.vercel.app/projects/sos-student-record-system)
 
-**Angular · NestJS · PostgreSQL · TypeORM**
+#### 02 / Photo House Management System
 
-[**Live application**](https://phms-delta.vercel.app/) · [Case study](https://my-portfolio1-theta-one.vercel.app/projects/photo-house-management-system)
+A staff workspace connecting **customer orders, payment records, production files, equipment, and branch operations**. Order progress, production progress, and payment status are modeled separately.
 
-### SOS Student Record System
+<sub>Angular · TypeScript · NestJS · PostgreSQL · TypeORM</sub>
 
-I implemented the frontend, Express API, and MySQL data layer for this academic team project. It brings student registration, attendance, grades, reports, and messaging into role-specific dashboards.
+[**Open the demo ↗**](https://phms-delta.vercel.app/) &nbsp; / &nbsp; [Implementation story](https://my-portfolio1-theta-one.vercel.app/projects/photo-house-management-system) &nbsp; / &nbsp; <sub>Source repository is private.</sub>
 
-**JavaScript · Bootstrap · Express · MySQL · Socket.IO**
+#### 03 / JIT Class Schedule Management System
 
-[**Staging demo**](https://srs-staging.vercel.app/) · [Case study](https://my-portfolio1-theta-one.vercel.app/projects/sos-student-record-system)
+A campus timetable application with **course offerings, room and instructor conflict checks, and published schedule search**. Draft and published schedules have distinct workflows.
 
-### Developer Portfolio & Content Studio
+<sub>React · Vite · Node.js · Express · MySQL</sub>
 
-A searchable collection of my projects with case studies, live demos, and authenticated content editing.
-
-**React · Vite · Express · MySQL**
-
-[**Open portfolio**](https://my-portfolio1-theta-one.vercel.app/) · [Source code](https://github.com/Girma-Ashetu/my-portfolio)
+[**Open the demo ↗**](https://jcsms.vercel.app/) &nbsp; / &nbsp; [Source code](https://github.com/Girma-Ashetu/JCSMS) &nbsp; / &nbsp; [Implementation story](https://my-portfolio1-theta-one.vercel.app/projects/jit-class-schedule-management-system)
 
 <details>
-<summary><strong>More project screenshots</strong></summary>
+<summary><strong>See the PHMS and JCSMS interfaces</strong></summary>
 
 <p><strong>Photo House Management System</strong></p>
-<a href="https://phms-delta.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/phms-dashboard.png" width="820" alt="Photo House staff dashboard showing grouped navigation and branch metrics"></a>
-<p><strong>SOS Student Record System</strong></p>
-<a href="https://srs-staging.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/srs-login-medium.jpg" width="820" alt="SOS Student Record System staging homepage"></a>
-<p><strong>Developer Portfolio</strong></p>
-<a href="https://my-portfolio1-theta-one.vercel.app/"><img src="https://my-portfolio1-theta-one.vercel.app/portfolio-home-real-medium.jpg" width="820" alt="Developer Portfolio homepage"></a>
+<a href="https://phms-delta.vercel.app/"><img src="assets/phms-preview.jpg" width="900" alt="PHMS administration dashboard with branch metrics, user roles, and permissions"></a>
+
+<p><strong>JIT Class Schedule Management System</strong></p>
+<a href="https://jcsms.vercel.app/"><img src="assets/jcsms-preview.jpg" width="900" alt="JIT Schedule homepage with campus imagery and timetable preview"></a>
 
 </details>
 
-[**Also built: Taste of Ethiopia**](https://github.com/Girma-Ashetu/Taste-of-Ethiopia.github.io), a PHP and MySQL site for exploring Ethiopian dishes.
+#### 04 / Developer Portfolio & Content Studio
 
-## Working stack
+The place where I document my work: **searchable projects, case studies, certificate management, and authenticated content editing**, with a database-backed contact workflow.
 
-- **Frontend** · React, Angular, TypeScript, JavaScript, Tailwind CSS, Bootstrap
-- **Backend and data** · Node.js, Express, NestJS, PHP, MySQL, PostgreSQL
-- **Build and deployment** · Git, GitHub, Vercel
+<sub>React · Vite · Node.js · Express · MySQL</sub>
 
-I’m deepening my work with Angular, NestJS, TypeScript, and PostgreSQL. I’m also exploring Django, Python, Java, MongoDB, and mobile development.
+[**Visit the portfolio ↗**](https://my-portfolio1-theta-one.vercel.app/) &nbsp; / &nbsp; [Source code](https://github.com/Girma-Ashetu/my-portfolio)
 
-## Connect
+### My toolkit
 
-I’m open to collaborating on practical web applications. [Connect on LinkedIn](https://www.linkedin.com/in/girma-ashetu-a146b9422) or [send me an email](mailto:girme405@gmail.com).
+**Frontend**<br>
+React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap
+
+**Backend & data**<br>
+Node.js, Express, NestJS, REST APIs, JWT, MySQL, PostgreSQL, TypeORM
+
+**Workflow**<br>
+Git, GitHub, Vercel, responsive layouts, keyboard-accessible interactions
+
+<details>
+<summary><strong>Learning and training</strong></summary>
+
+- Continuing to study Django and MongoDB and deepen my Angular and NestJS skills.
+- Python and Java/JDBC coursework and practice.
+- Ethical Hacker, Cisco Networking Academy — April 2025.
+- Python Essentials 1 and 2, Cisco Networking Academy — October 2025.
+
+</details>
+
+### How I approach a build
+
+**Understand the workflow → connect the interface and data → test and refine.**
+
+I document what I built, the decisions behind it, and what still needs verification. My project stories focus on implementation rather than unsupported adoption or performance claims.
+
+---
+
+<div align="center">
+
+### Have a useful problem to solve?
+
+[**Start a conversation on Upwork**](https://www.upwork.com/freelancers/~013f2ff67dd4c17d53) &nbsp; / &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/girma-ashetu-a146b9422) &nbsp; / &nbsp; [Email me](mailto:seniashetu@gmail.com)
+
+<sub>Building thoughtfully. Learning continuously.</sub>
+
+</div>
